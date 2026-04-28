@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonderstruck | Enchanted</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<style> 
+    body {
+        background: linear-gradient(rgba(30, 10, 50, 0.8), rgba(10, 5, 20, 0.9)), 
+                    url('https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=1920&q=80'); 
+        background-attachment: fixed;
+        background-size: cover;
+        background-position: center;
+        color: #f3e5f5;
+        font-family: 'Playfair Display', serif;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow-x: hidden;
+    }
+
+    @keyframes sparkle {
+        0% { text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #d4af37; }
+        50% { text-shadow: 0 0 20px #fff, 0 0 30px #e1bee7, 0 0 40px #9575cd; }
+        100% { text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #d4af37; }
+    }
+
+    header {
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    header h1 {
+        font-family: 'Pinyon Script', cursive;
+        font-size: 120px;
+        margin: 0;
+        color: #d4af37;
+        animation: sparkle 3s infinite alternate;
+    }
+
+    header p {
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        font-size: 14px;
+        opacity: 0.8;
+    }
+
+    .media-wrapper {
+        position: relative;
+        padding: 15px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(212, 175, 55, 0.3);
+        border-radius: 20px;
+        backdrop-filter: blur(5px);
+        box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        margin-bottom: 60px;
+    }
+
+    .audio-player {
+        margin-bottom: 80px;
+        text-align: center;
+    }
+
+    .lyrics-section {
+        max-width: 800px;
+        text-align: center;
+        background: rgba(20, 10, 30, 0.6);
+        padding: 60px;
+        border-radius: 100px 100px 0 0;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 -20px 40px rgba(0,0,0,0.3);
+    }
+
+    .lyrics-section h2 {
+        font-family: 'Pinyon Script', cursive;
+        font-size: 50px;
+        color: #d4af37;
+        margin-bottom: 40px;
+    }
+
+    .lyrics-content {
+        font-size: 20px;
+        line-height: 2;
+        font-style: italic;
+    }
+
+    .highlight-verse {
+        color: #fff;
+        font-weight: 700;
+        text-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+    }
+
+    .sparkle-overlay {
+        position: fixed;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+        pointer-events: none;
+        z-index: 1;
+        opacity: 0.3;
+    }
+</style>
+<body>
+
+<div class="sparkle-overlay"></div>
+
+<header>
+    <p>Please don't be in love with someone else</p>
+    <h1>Enchanted</h1>
+    <p>A Taylor Swift Fan Experience</p>
+</header>
+
+<div class="media-wrapper">
+    <!-- Google Drive Video Embed -->
+    <iframe src="https://drive.google.com/file/d/1eTn0NhwUOR_KFM2HXPUlmQ9LYdJmZMeK/preview" 
+            width="640" height="360" allow="autoplay" allowfullscreen>
+    </iframe>
+</div>
+
+<div class="audio-player">
+    <!-- Google Drive Audio Embed -->
+    <iframe src="https://drive.google.com/file/d/1Lh2XVmCa-1nJ44D2xdrfGZZtHfRq_Jgk/preview" 
+            width="300" height="80" allow="autoplay">
+    </iframe>
+</div>
+
+<div class="lyrics-section">
+    <h2>Lyrics</h2>
+    <div class="lyrics-content">
+        <p>
+            There I was again tonight<br>
+            Forcing laughter, faking smiles<br>
+            Same old tired, lonely place<br>
+            Walls of insincerity, shifting eyes and vacancy<br>
+            Vanished when I saw your face<br>
+            All I can say is, it was enchanting to meet you<br><br>
+
+            Your eyes whispered, "Have we met?"<br>
+            'Cross the room your silhouette<br>
+            Starts to make its way to me<br>
+            The playful conversation starts<br>
+            Counter all your quick remarks<br>
+            Like passing notes in secrecy<br><br>
+
+            And it was enchanting to meet you<br>
+            All I can say is, I was enchanted to meet you<br><br>
+
+            <span class="highlight-verse">
+            This night is sparkling, don't you let it go<br>
+            I'm wonderstruck, blushing all the way home<br>
+            I'll spend forever wondering if you knew<br>
+            I was enchanted to meet you
+            </span><br><br>
+
+            The lingering question kept me up<br>
+            2 AM, who do you love?<br>
+            I wonder 'til I'm wide awake<br>
+            And now I'm pacing back and forth<br>
+            Wishing you were at my door<br>
+            I'd open up and you would say, "Hey"<br><br>
+
+            It was enchanting to meet you<br>
+            All I know is, I was enchanted to meet you<br><br>
+
+            <span class="highlight-verse">
+            This night is sparkling, don't you let it go<br>
+            I'm wonderstruck, blushing all the way home<br>
+            I'll spend forever wondering if you knew<br>
+            That this night is flawless, don't you let it go<br>
+            I'm wonderstruck, dancing around all alone<br>
+            I'll spend forever wondering if you knew<br>
+            I was enchanted to meet you
+            </span><br><br>
+
+            This is me praying that<br>
+            This was the very first page<br>
+            Not where the story line ends<br>
+            My thoughts will echo your name, until I see you again<br>
+            These are the words I held back, as I was leaving too soon<br>
+            I was enchanted to meet you<br><br>
+
+            <span class="highlight-verse">
+            Please don't be in love with someone else<br>
+            Please don't have somebody waiting on you<br>
+            Please don't be in love with someone else<br>
+            Please don't have somebody waiting on you
+            </span><br><br>
+
+            <span class="highlight-verse">
+            This night is sparkling, don't you let it go<br>
+            I'm wonderstruck, blushing all the way home<br>
+            I'll spend forever wondering if you knew<br>
+            This night is flawless, don't you let it go<br>
+            I'm wonderstruck, dancing around all alone<br>
+            I'll spend forever wondering if you knew<br>
+            I was enchanted to meet you
+            </span><br><br>
+
+            <span class="highlight-verse">
+            Please don't be in love with someone else<br>
+            Please don't have somebody waiting on you
+            </span><br><br>
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
